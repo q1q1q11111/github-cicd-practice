@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CI/CD 课堂练习</title>
+</head>
+<body>
+  <h1>我的 CI/CD 演示站点（v2 自动发布成功）</h1>
+  <p>作者：罗鑫（计算机246）</p>
+  <p>页面打开时间：<time id="opened-at"></time></p>
+  <p>此时间不是构建或部署时间；请到 Actions 核对发布记录。</p>
+  <script>
+    const now = new Date();
+    const target = document.getElementById('opened-at');
+    target.dateTime = now.toISOString();
+    target.textContent = now.toLocaleString();
+  </script>
+</body>
+</html>
